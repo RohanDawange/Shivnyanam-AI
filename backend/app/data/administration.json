@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Ashta Pradhan Mandal",
+    "slug": "ashta-pradhan-mandal",
+    "overview": "The eight-minister merit-based cabinet created by Chhatrapati Shivaji Maharaj to administer the Maratha state professionally.",
+    "details": "Unlike traditional hereditary monarchies, Shivaji Maharaj's Ashta Pradhan Mandal was strictly merit-based. Ministers were paid cash salaries (not land grants) to prevent feudal corruption. The eight positions: Peshwa (Prime Minister) for overall administration; Amatya/Muzumdar (Finance Minister) for treasury audits; Sachiv/Shurunavis (Secretary) for decrees and correspondence; Mantri/Waqia-Navis (Interior Minister) for intelligence and security; Senapati/Sari-Naubat (Commander-in-Chief) for military operations; Sumant/Dabir (Foreign Minister) for diplomacy; Nyayadhish (Chief Justice) for judicial courts; Panditrao (High Priest) for religious and social affairs. This revolutionary system separated civil, military, and judicial powers centuries before modern constitutions."
+  },
+  {
+    "name": "Maratha Navy",
+    "slug": "maratha-navy",
+    "overview": "India's first organized sovereign navy, built by Chhatrapati Shivaji Maharaj to guard the 720km Konkan coastline against Portuguese, British, and Siddi navies.",
+    "details": "Shivaji Maharaj built shipyards at Malvan, Vijaydurg, and Kalyan. The Maratha fleet comprised Gurabs (large warships with cannons), Gallivats (medium agile vessels), and Shibars (smaller patrol boats). He constructed sea forts directly in the ocean — Sindhudurg (1664) and Vijaydurg — which remain engineering marvels. The legendary Admiral Kanhoji Angre later made the Maratha navy undefeated against the British, Dutch, and Portuguese. Shivaji Maharaj is honored as the 'Father of the Indian Navy'."
+  },
+  {
+    "name": "Fort Administration System",
+    "slug": "fort-administration-system",
+    "overview": "A brilliant anti-corruption check-and-balance system deployed inside every Maratha fort, preventing mutiny and treachery.",
+    "details": "Each fort had three officers of deliberately different castes: Killedar (Havaldar) — the military commander, typically Maratha, responsible for defense and holding the gate keys. Sabnis (Civil Officer) — typically Brahmin, managing budgets, personnel records, food registers, and official documents. Karkhanis (Storekeeper) — typically CKP/Mawala, accountable for grain storage, gunpowder, arms inventory, and maintenance. This tripartite hierarchy made collusion extremely difficult. No single officer could betray or sell the fort without the other two resisting. Officers served fixed terms and were regularly rotated to prevent personal attachment to territory."
+  },
+  {
+    "name": "Revenue System (Ryotwari)",
+    "slug": "revenue-system-ryotwari",
+    "overview": "Shivaji Maharaj's direct revenue collection system that eliminated feudal middlemen and reduced exploitation of peasant farmers.",
+    "details": "Shivaji Maharaj abolished the exploitative Deshmukh-Deshpande feudal revenue collection system. Under Ryotwari, revenue was collected directly from peasant farmers (Ryots) by state officials, preventing landlord exploitation. Revenue assessments were based on actual land productivity, not fixed demands. In drought years, taxes were reduced or waived. Farmers kept a fair share of their produce. This system funded the Swarajya without impoverishing rural Maharashtra and is considered an early precursor to modern direct taxation. The Peshwa later expanded and formalized this system across the Maratha territories."
+  }
+]

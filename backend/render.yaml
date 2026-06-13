@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: shivnyanam-ai-backend
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: CORS_ORIGINS
+        value: https://your-frontend-domain.vercel.app
+      - key: CHROMA_DIR
+        value: ./chroma_store
+      - key: DATABASE_URL
+        value: sqlite:///./shivnyanam.db
+      - key: GEMINI_API_KEY
+        sync: false

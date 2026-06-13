@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Raigad Fort",
+    "slug": "raigad-fort",
+    "overview": "Capital of the Maratha Swarajya, where Shivaji Maharaj was crowned Chhatrapati on 6 June 1674.",
+    "details": "Raigad sits at 2,700 ft in the Sahyadri range, Raigad district, Maharashtra. Designed by Hiroji Indulkar, it has the Maha Darwaja, Nagarkhana, royal court, Jagadishwar temple, and Shivaji Maharaj's samadhi. Reached today via the Raigad Ropeway."
+  },
+  {
+    "name": "Rajgad Fort",
+    "slug": "rajgad-fort",
+    "overview": "Capital of Swarajya for 26 years before Raigad; Shivaji Maharaj's primary residence in his early reign.",
+    "details": "Rajgad has three machis (Suvela, Sanjivani, Padmavati) and the Balekilla citadel. Saibai, Shivaji's first wife, passed away here. Located in Pune district."
+  },
+  {
+    "name": "Torna Fort",
+    "slug": "torna-fort",
+    "overview": "First fort captured by Shivaji Maharaj in 1646 at the age of 16 — the foundation of Swarajya.",
+    "details": "Also known as Prachandagad. Located in Pune district at 4,603 ft, the highest hill fort in Pune. Renamed Prachandagad after extensive fortification."
+  },
+  {
+    "name": "Pratapgad Fort",
+    "slug": "pratapgad-fort",
+    "overview": "Site of the legendary 1659 encounter where Shivaji Maharaj eliminated Afzal Khan with the wagh nakh.",
+    "details": "Built in 1656 by Moropant Trimbak Pingle. Houses the Bhavani temple where Shivaji prayed before the meeting. Located near Mahabaleshwar, Satara district."
+  },
+  {
+    "name": "Sinhagad Fort",
+    "slug": "sinhagad-fort",
+    "overview": "Originally Kondana; renamed Sinhagad after Tanaji Malusare's martyrdom in 1670.",
+    "details": "Stands at 4,304 ft in Pune district. Features Tanaji's memorial, Pune Darwaja, Kalyan Darwaja, and Rajaram Maharaj's samadhi."
+  },
+  {
+    "name": "Sindhudurg Fort",
+    "slug": "sindhudurg-fort",
+    "overview": "Sea fort built between 1664-67 on a rocky islet off Malvan; cornerstone of the Maratha navy.",
+    "details": "Designed by Hiroji Indulkar, with 3 km of walls, 42 bastions, and a temple housing the only existing handprint and footprint of Shivaji Maharaj in stone."
+  },
+  {
+    "name": "Purandar Fort",
+    "slug": "purandar-fort",
+    "overview": "Site of the 1665 Treaty of Purandar with Jai Singh I; birthplace of Sambhaji Maharaj.",
+    "details": "Twin fort with Vajragad. Located in Pune district at 4,472 ft. Murarbaji Deshpande's bravery during the 1665 siege is legendary."
+  },
+  {
+    "name": "Panhala Fort",
+    "slug": "panhala-fort",
+    "overview": "Largest fort in the Deccan; from here Shivaji Maharaj escaped to Vishalgad through Pavan Khind in 1660.",
+    "details": "Located near Kolhapur. Held by the Marathas, Mughals, and later Tarabai who made it her capital. Houses Andhar Bavadi, Kalavanticha Mahal, and Sajja Kothi."
+  },
+  {
+    "name": "Shivneri Fort",
+    "slug": "shivneri-fort",
+    "overview": "Birthplace of Chhatrapati Shivaji Maharaj on 19 February 1630.",
+    "details": "Located in Junnar, Pune district. Features the Shivai Devi temple (after whom Shivaji was named), Badami Talav, and the room where Jijamata gave birth."
+  },
+  {
+    "name": "Vijaydurg Fort",
+    "slug": "vijaydurg-fort",
+    "overview": "'Eastern Gibraltar' — strongest naval fort on the Konkan coast, built by the Shilaharas and strengthened by Shivaji Maharaj.",
+    "details": "Three-tiered walls, 27 bastions, and an underwater wall to wreck enemy ships. Base of Kanhoji Angre, the formidable Maratha admiral."
+  }
+]
